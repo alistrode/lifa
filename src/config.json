@@ -1,0 +1,59 @@
+{
+  "port": 8790,
+  "host": "127.0.0.1",
+  "proxy": "http://127.0.0.1:7897",
+  "intervalMinutes": 30,
+  "paths": {
+    "priceRadarDb": "%USERPROFILE%/Documents/deepseek-harness/default-workspace/price-radar/data/price-radar.db",
+    "relayWatchDir": "%USERPROFILE%/Desktop/中转哨塔/data",
+    "paperplaneBotDb": "%USERPROFILE%/Downloads/paperplane-bot/data/bot.db",
+    "holidays": "data/holidays.json"
+  },
+  "siteUrl": "https://krysuyvovnonnece.cn/",
+  "openrouterUrl": "https://openrouter.ai/api/v1/models",
+  "telegram": {
+    "group": "claudecode_cn",
+    "channel": "ai_news_cn"
+  },
+  "thresholds": {
+    "priceChangePct": 15,
+    "minPriceCents": 100,
+    "maxPriceChangePct": 1000,
+    "relayRatioChangePct": 15,
+    "openrouterPriceChangePct": 15
+  },
+  "official": {
+    "openai": {
+      "name": "OpenAI",
+      "status": "https://status.openai.com/api/v2/status.json",
+      "pricing": "https://platform.openai.com/docs/pricing",
+      "news": "https://openai.com/news/"
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "status": "https://status.anthropic.com/api/v2/status.json",
+      "pricing": "https://www.anthropic.com/pricing",
+      "news": "https://www.anthropic.com/news"
+    },
+    "google": {
+      "name": "Google",
+      "status": "https://status.cloud.google.com/incidents.json",
+      "pricing": "https://ai.google.dev/pricing",
+      "news": "https://blog.google/technology/ai/"
+    },
+    "deepseek": {
+      "name": "DeepSeek",
+      "pricing": "https://api-docs.deepseek.com/quick_start/pricing",
+      "news": "https://api-docs.deepseek.com/zh-cn/updates/"
+    }
+  },
+  "macro": {
+    "series": {
+      "cpi": "CHNCPIALLMINMEI",
+      "m2": "MABMM301CNM189S",
+      "brent": "DCOILBRENTEU",
+      "wheat": "PWHEAMTUSDM",
+      "gas": "PNGASUSUSDM"
+    }
+  }
+}

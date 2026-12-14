@@ -1,0 +1,8 @@
+﻿Product: 历法台 Lifa
+Version: 0.1.0
+Build date: 2026-12-15
+Target: Windows x64 source + self-contained package
+Runtime: Node.js 24.22.3 (bundled in release package); source requires Node.js >= 22.5
+Architecture: local web service on http://127.0.0.1:8790/
+Startup: Start.cmd (source) / start.cmd (release package)
+Changes: 初版：星空星盘前端；太阳、太阴、群星、居舍、水文、天地、四季与地块观测；数据越阈生节气；生产活动与手记；奇幻星盘图标。
