@@ -5,3 +5,5 @@ src/data/*.db-shm
 *.log
 .chrome-*/
 Thumbs.db
+*.lnk
+!src/shortcuts/*.lnk

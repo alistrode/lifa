@@ -10,7 +10,7 @@
 
 **Windows 自包含包（推荐）**
 
-从 [Releases](https://github.com/alistrode/lifa/releases) 下载 `lifa-v0.1.0-win-x64.zip`，解压后双击 `start.cmd`。包内已带 Node 运行时，不需要另装 Node；控制台窗口就是服务进程，关掉窗口即停止服务。
+从 [Releases](https://github.com/alistrode/lifa/releases) 下载 `lifa-v0.1.1-win-x64.zip`，解压后双击 `start.cmd`。包内已带 Node 运行时，不需要另装 Node；控制台窗口就是服务进程，关掉窗口即停止服务。分发包内附桌面快捷方式原文件 `app\shortcuts\历法台.lnk`（仓库内位于 `src/shortcuts/`）；它指向本机源码目录与图标，内含本机绝对路径，换目录时可能需重建。
 
 **源码运行**
 
@@ -84,6 +84,7 @@ lifa/
 ├─ README.md / SKILL.md / DEPENDENCIES.md / MODELS.md / VERSION.txt
 ├─ preview.png / THIRD_PARTY_NOTICES.md
 └─ src/
+   ├─ shortcuts/          桌面快捷方式原文件（历法台.lnk）
    ├─ server/
    │  ├─ index.mjs        本地 HTTP + API + 静态页
    │  ├─ db.mjs           SQLite 结构与读写
